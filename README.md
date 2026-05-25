@@ -32,6 +32,7 @@ A ray tracer built in C++ following the *Ray Tracing in One Weekend* series.
 ```bash
 g++ src/main.cpp -o raytracer
 ./raytracer > image.ppm
+convert image.ppm image.png
 ```
 
 ## Future Improvements
@@ -41,7 +42,8 @@ g++ src/main.cpp -o raytracer
 
 ## References
 
-- https://raytracing.github.io/books/RayTracingInOneWeekend.html
+-Ray Tracing in One Weekend
+https://raytracing.github.io/books/RayTracingInOneWeekend.html
 
 ## Author
 
